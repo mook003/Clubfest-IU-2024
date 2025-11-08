@@ -1,0 +1,3 @@
+2024-10-06 17:12:03,783 - URBasic_rtdeEvent - ERROR - Lost some RTDE at 2498.057 - 23.999999999887223 milliseconds since last package
+2024-10-06 17:20:42,859 - URBasic_realTimeClientEvent - ERROR - SendProgram: Safety Stop
+2024-10-06 17:20:42,915 - URBasic_realTimeClientEvent - WARNING - Could not send program!

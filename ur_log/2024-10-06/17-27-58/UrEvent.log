@@ -1,0 +1,2 @@
+2024-10-06 17:28:01,118 - URBasic_rtdeEvent - ERROR - Lost some RTDE at 3455.3109999999997 - 23.999999999887223 milliseconds since last package
+2024-10-06 17:28:01,485 - URBasic_realTimeClientEvent - ERROR - SendProgram: Program Stopped but not finiched!!!
